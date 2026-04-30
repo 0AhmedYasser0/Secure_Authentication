@@ -3,6 +3,7 @@ from database import init_db
 from routes.auth import auth_bp
 from routes.protected import protected_bp
 
+
 app = Flask(__name__)
 app.secret_key = "supersecretkey_change_in_production"
 
