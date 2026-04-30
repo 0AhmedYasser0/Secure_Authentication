@@ -1,4 +1,4 @@
-# SecureAuth - Secure Authentication System
+# SecureAuth - Secure Authentication System  .
 
 A complete authentication system built with Flask, implementing real-world security practices.
 
