@@ -11,6 +11,7 @@ app.secret_key = "supersecretkey_change_in_production"
 app.register_blueprint(auth_bp)
 app.register_blueprint(protected_bp)
 
+
 # Initialize database on startup
 with app.app_context():
     init_db()
